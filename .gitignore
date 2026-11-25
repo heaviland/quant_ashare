@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+data/bars/
+data/demo/
+data/*.parquet
+data/*.json
+output/
